@@ -1,0 +1,13 @@
+private/
+*.zip
+*.pack
+*.ldr
+*.elf
+*.o
+*.a
+*.oxy
+*.g0
+*.g1
+kit.json
+*.wasm
+.DS_Store

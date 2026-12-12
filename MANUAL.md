@@ -1,0 +1,32 @@
+# CHORDI user manual
+
+Describes the hardware-tested v23 development baseline. Installation from the public builder is not available yet.
+
+## Main page
+
+| Encoder | Turn | Click | Double click |
+|---|---|---|---|
+| 1 | Key | Clear held left slot / restore current set | — |
+| 2 | Factory set | Open browser | SAVE ? |
+| 3 | Melody method | CHORDS / MELODY; confirm PUSH first | — |
+| 4 | CHORD / BASS / B+CH / ARP | Settings | Mute left chords |
+
+In CHORDS mode, right tiles audition related chords. In MELODY mode, right keys play notes mapped from the last left harmonic anchor; encoder 3 selects SCALE, EXTEND, BLUES, APPR or HYBRID. The method label is hidden in CHORDS. The last played chord remains in the central display, with its note count and selection ring. Muting left chords preserves harmonic selection and melody mapping while silencing left playback; right playback is unaffected. In COLOR, muted tiles are darker grey with dark text; MONO retains dim outlines.
+
+## Assign and edit
+
+Hold a right chord key and tap a left tile, then press encoder 3 while PUSH is shown. Hold a left tile and click encoder 1 to clear it. With no held tile, encoder 1 restores the loaded set (or cancels a pending assignment). Shift + encoder turns edit register, quality and extension of the targeted chord; Shift + encoder 4 controls HOLD. Shift + minus/plus changes an individual held left tile's octave or the overall octave with no held tile. Use the labels on the Shift page.
+
+## Browser and MINE
+
+Click encoder 2 in the main menu. Turn encoder 1 to browse categories; click it to toggle a filter. Genres combine by union; selected moods narrow the results. No filter displays all sets. Turn encoder 2 to highlight a matching set and click it to load and return. Encoder 3 is unused. Encoder 4 is only used for MINE deletion.
+
+Double-click encoder 2 on the main page, then click again within three seconds while SAVE ? blinks. The first empty MINE slot is used. FULL means all twenty slots are occupied. To delete, highlight a MINE entry in the browser; click encoder 4 once to arm DELETE ?, again to confirm. Moving the selection or waiting three seconds cancels deletion. Factory entries cannot be deleted. Allow several seconds for user storage to write before turning off the device.
+
+## Settings
+
+Click encoder 4 to open or close. Settings vary with playback mode. CHORD and B+CH expose strum, order, FEEL and skin; BASS and ARP expose their rhythmic controls. Rates include straight and triplet subdivisions. COLOR and MONO change the interface, not the notes. B+CH combines chord playback with bass.
+
+## Notation
+
+Major triads have no suffix; m = minor, M7 = major seventh, 7 = dominant seventh, ° = diminished, ø7 = half-diminished, + = augmented, sus = suspended fourth, sus2 = suspended second. Longer labels can stack. Flats use b. Center dots count chord notes. Back up projects and user storage before changing experimental firmware.
