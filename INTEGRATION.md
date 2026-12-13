@@ -1,6 +1,8 @@
 # Compiled distribution proposal
 
-Audit basis: private v23 and SDK 1.44 pinned at `18d713cd4d0cb46acb6642a568af80f68097565b`; staging documentation reviewed at `583db737914339bedcb869be8e8b29a421c3ec6c`.
+Current development baseline: private v26. Local SDK integration, octave handling and focus isolation have progressed since this original audit; 153 SDK tests and three host suites passed for v26. The following proposal records the original v23 audit and is not a claim that every listed issue remains unresolved. Public bundle compatibility, final device validation and distribution approval are not established by these local tests.
+
+Original audit basis: private v23 and SDK 1.44 pinned at `18d713cd4d0cb46acb6642a568af80f68097565b`; staging documentation reviewed at `583db737914339bedcb869be8e8b29a421c3ec6c`.
 
 [Encrypted site bundle contract](https://github.com/etcetc000/open-xy/blob/staging/docs/catalog.md#encrypted-site-bundles) permits compiled distribution without publishing sources, but is not DRM. The site must list the bundle and its unlock file must be provided by an authorized distributor. A bundle cannot replace a site's shared SDK objects. No permission or inclusion has yet been obtained.
 
