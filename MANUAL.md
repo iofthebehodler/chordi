@@ -1,6 +1,6 @@
 # CHORDI user manual
 
-Describes the hardware-tested v23 development baseline. Installation from the public builder is not available yet.
+Describes the private v26 development baseline. Earlier builds were hardware-tested; v26 device validation is not confirmed here. Installation from the public builder is not available yet.
 
 ## Main page
 
@@ -15,7 +15,11 @@ In CHORDS mode, right tiles audition related chords. In MELODY mode, right keys 
 
 ## Assign and edit
 
-Hold a right chord key and tap a left tile, then press encoder 3 while PUSH is shown. Hold a left tile and click encoder 1 to clear it. With no held tile, encoder 1 restores the loaded set (or cancels a pending assignment). Shift + encoder turns edit register, quality and extension of the targeted chord; Shift + encoder 4 controls HOLD. Shift + minus/plus changes an individual held left tile's octave or the overall octave with no held tile. Use the labels on the Shift page.
+Hold a right chord key and tap a left tile, then press encoder 3 while PUSH is shown. Hold a left tile and click encoder 1 to clear it. With no held tile, encoder 1 restores the loaded set (or cancels a pending assignment). Shift + encoder turns edit register, quality and extension of the targeted chord; Shift + encoder 4 controls HOLD. Minus/plus shifts the right-side notes or chords down/up one octave. Shift + minus/plus shifts the left-side chords down/up one octave. The two offsets are independent (−3 to +3 octaves); existing per-tile Shift-menu octave controls remain unchanged. The scale label has no octave suffix. Use the labels on the Shift page.
+
+## Track focus
+
+Manual CHORDI controls (Shift, encoders, octave buttons, editing, mute and preset selection) act only while the CHORDI interface is focused. Operating another track does not modify a background CHORDI instance. Background playback continues normally.
 
 ## Browser and MINE
 
@@ -25,7 +29,7 @@ Double-click encoder 2 on the main page, then click again within three seconds w
 
 ## Settings
 
-Click encoder 4 to open or close. Settings vary with playback mode. CHORD and B+CH expose strum, order, FEEL and skin; BASS and ARP expose their rhythmic controls. Rates include straight and triplet subdivisions. COLOR and MONO change the interface, not the notes. B+CH combines chord playback with bass.
+Click encoder 4 to open or close. Settings vary with playback mode. CHORD and B+CH expose strum, order, FEEL and skin; BASS and ARP expose their rhythmic controls. Rates include straight and triplet subdivisions. COLOR and MONO change the interface, not the notes. MONO uses a softened brightest tile fill to improve selection-outline visibility. B+CH combines chord playback with bass.
 
 ## Notation
 
