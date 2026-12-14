@@ -1,6 +1,6 @@
 # CHORDI user manual
 
-Describes the private v26 development baseline. Earlier builds were hardware-tested; v26 device validation is not confirmed here. Installation from the public builder is not available yet.
+Describes the private v27 development baseline, hardware-tested by the maintainer in a combined SDK 1.46 firmware build. Installation from the public builder is not available yet.
 
 ## Main page
 
@@ -16,6 +16,20 @@ In CHORDS mode, right tiles audition related chords. In MELODY mode, right keys 
 ## Assign and edit
 
 Hold a right chord key and tap a left tile, then press encoder 3 while PUSH is shown. Hold a left tile and click encoder 1 to clear it. With no held tile, encoder 1 restores the loaded set (or cancels a pending assignment). Shift + encoder turns edit register, quality and extension of the targeted chord; Shift + encoder 4 controls HOLD. Minus/plus shifts the right-side notes or chords down/up one octave. Shift + minus/plus shifts the left-side chords down/up one octave. The two offsets are independent (−3 to +3 octaves); existing per-tile Shift-menu octave controls remain unchanged. The scale label has no octave suffix. Use the labels on the Shift page.
+
+### Shift-menu voicing labels
+
+Turn encoder 1 while holding Shift to select one of the 19 register and voicing states. The v27 display uses the following labels, in existing selection order:
+
+| Family | Displayed values |
+|---|---|
+| Conventional | -1 ROOT, -1 INV 1, -1 INV 2, 0 ROOT, 0 INV 1, 0 INV 2, +1 ROOT |
+| Open | OPEN ROOT, OPEN INV 1, OPEN INV 2 |
+| Drop 2 | DROP 2 ROOT, DROP 2 INV 1, DROP 2 INV 2 |
+| Drop 3 | DROP 3 ROOT, DROP 3 INV 1, DROP 3 INV 2 |
+| Spread | SPREAD ROOT, SPREAD INV 1, SPREAD INV 2 |
+
+ROOT means root position; INV 1 and INV 2 mean first and second inversion. The longer labels replace abbreviated display text only: the voicing algorithms, selection order and saved values are unchanged. No new WIDE family was added.
 
 ## Track focus
 
