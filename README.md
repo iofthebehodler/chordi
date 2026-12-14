@@ -2,9 +2,9 @@
 
 A chord and melody player for the Teenage Engineering OP-XY, ported and extended from Faust (LaP0573)'s Maestro for OP-1 Field.
 
-**Development baseline: CHORDI v26 · target OS 1.2.1 · SDK 1.44 lineage**
+**Development baseline: CHORDI v27 · target OS 1.2.1 · tested with locally merged SDK 1.46**
 
-v26 adds track-focus isolation for manual controls, retaining v25’s independent left/right octave shifts and the softened MONO palette from v24. Local SDK and host tests passed; v26 hardware validation is not confirmed here.
+v27 improves the readability of all 19 Shift-menu voicing labels, spelling out OPEN, DROP 2, DROP 3 and SPREAD and separating inversion numbers with spaces. Voicing algorithms and saved IDs are unchanged. It retains v26 track-focus isolation, v25 independent left/right octave shifts and the softened MONO palette from v24. The maintainer reports successful hardware testing with SCALES+ v5 (palette fix) and the selected community collection using SDK 1.46 and experimental expanded memory.
 
 ![Earlier development interface (v15)](screenshots/color-v15.jpg)
 
@@ -26,4 +26,4 @@ The graphics are provided for review; no rights are granted to the original priv
 
 ![Earlier hardware browser photo (v21)](screenshots/browser-v21.webp)
 
-These historical photographs do not depict every v26 change. The photographs predate the final visible rename; the browser photo also predates the final DELETE ? spacing adjustment.
+These historical photographs do not depict every v27 change. The photographs predate the final visible rename; the browser photo also predates the final DELETE ? spacing adjustment.
