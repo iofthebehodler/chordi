@@ -2,6 +2,72 @@
 
 Describes the private v27 development baseline, hardware-tested by the maintainer in a combined SDK 1.46 firmware build. Installation from the public builder is not available yet.
 
+## QUICK START GUIDE
+
+CHORDI has three settings screens: the main menu, the Shift chord-editing menu and the playback settings menu. Encoders are numbered 1–4 from left to right. These controls apply while the CHORDI interface is focused.
+
+### 1. MAIN MENU
+
+**Encoder 1**
+- Turn = musical key / scale selection.
+- Click = restore the loaded chord set, or cancel a pending assignment.
+- Hold a left-hand chord key + click = clear that slot.
+
+**Encoder 2**
+- Turn = chord set selection.
+- Single-click = enter chord set browser.
+- Double-click = save custom chord set; click once more within three seconds to confirm blinking SAVE ?.
+
+**Encoder 3**
+- Turn = melody black-key method selection.
+- Click = toggle MELODY / CHORD mode (confirm PUSH instead when a chord assignment is pending).
+
+**Encoder 4**
+- Turn = CHORD / BASS / BASS + CHORD (B+CH) / ARP selection.
+- Single-click = enter playback settings.
+- Double-click = mute / unmute left-hand chords.
+
+### 2. SHIFT MENU
+
+*Access by holding Shift while the main menu is displayed. Release Shift to return.*
+
+- **Encoder 1 turn** = voicing selection.
+- **Encoder 2 turn** = chord quality selection (MAJ / MIN / DIM / AUG / SUS2 / SUS4).
+- **Encoder 3 turn** = chord type / extension selection (TRIAD through 13TH).
+- **Encoder 4 turn** = chord FREE / HOLD.
+
+Shift + right-hand piano key selects the root of the selected chord chromatically.
+
+### 3. BASS / ARP SETTINGS MENU (PLAYBACK SETTINGS)
+
+*Access or exit with a single encoder 4 click. Available settings depend on the selected playback mode.*
+
+| Encoder turn | CHORD / B+CH | BASS | ARP |
+| --- | --- | --- | --- |
+| 1 | Strum | Bass pattern | Arp pattern |
+| 2 | Strum order | Rate | Rate |
+| 3 | FEEL (humanize) | FEEL (humanize) | FEEL (humanize) |
+| 4 | SKIN (COLOR / MONO) | Note length | Gate length |
+
+Unlike MAESTRO v139, CHORDI v27 has no separate fourth playback Shift menu: shifted encoder turns in playback settings adjust the same parameters. Click encoder 4 to return to the main menu before double-clicking it to mute.
+
+### CHORD SET BROWSER
+
+*Access with a single encoder 2 click from the main menu.*
+
+- **Encoder 1:** turn = navigate filters; click = toggle filter.
+- **Encoder 2:** turn = browse chord sets; click = load selected set and return.
+- **Encoder 3:** unused.
+- **Encoder 4:** click = arm DELETE ? for a MINE set; click again within three seconds to confirm.
+
+### Chord assignment and octaves
+
+- Hold a right-hand chord key and tap a left-hand destination key; click encoder 3 while PUSH is displayed to confirm.
+- Minus / plus = right-side octave down / up.
+- Shift + minus / plus = left-side octave down / up.
+
+For further details, see the detailed sections below.
+
 ## Main page
 
 | Encoder | Turn | Click | Double click |
