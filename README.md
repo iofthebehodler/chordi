@@ -2,13 +2,13 @@
 
 A chord and melody player for the Teenage Engineering OP-XY, ported and extended from Faust (LaP0573)'s Maestro for OP-1 Field.
 
-**Development baseline: CHORDI v27 · target OS 1.2.1 · tested with locally merged SDK 1.46**
+**Development baseline: CHORDI v34 · target OS 1.2.1 · tested with locally merged SDK 1.46**
 
-v27 improves the readability of all 19 Shift-menu voicing labels, spelling out OPEN, DROP 2, DROP 3 and SPREAD and separating inversion numbers with spaces. Voicing algorithms and saved IDs are unchanged. It retains v26 track-focus isolation, v25 independent left/right octave shifts and the softened MONO palette from v24. The maintainer reports successful hardware testing with SCALES+ v5 (palette fix) and the selected community collection using SDK 1.46 and experimental expanded memory.
+v34 aligns chord nomenclature with MAESTRO v156 and improves label sizing, centering and two-line layout. It retains adaptive melody mapping, four settings screens, chord-edit retriggering for held chords and the five-category MONO palette. The maintainer reports successful hardware operation of v34 on the combined local SDK 1.46 firmware with SCALES+ v5 (palette fix) and experimental expanded memory.
 
 ## QUICK START GUIDE
 
-CHORDI has three settings screens: the main menu, the Shift chord-editing menu and the playback settings menu. Encoders are numbered 1–4 from left to right. These controls apply while the CHORDI interface is focused.
+CHORDI has four settings screens: the main menu, the Shift chord-editing menu, the playback settings menu and its secondary Shift menu. Encoders are numbered 1–4 from left to right. These controls apply while the CHORDI interface is focused.
 
 ### 1. MAIN MENU
 
@@ -23,8 +23,8 @@ CHORDI has three settings screens: the main menu, the Shift chord-editing menu a
 - Double-click = save custom chord set; click once more within three seconds to confirm blinking SAVE ?.
 
 **Encoder 3**
-- Turn = melody black-key method selection.
-- Click = toggle MELODY / CHORD mode (confirm PUSH instead when a chord assignment is pending).
+- Turn = CHORDS / MELODY mode selection.
+- Click = confirm PUSH when a chord assignment is pending.
 
 **Encoder 4**
 - Turn = CHORD / BASS / BASS + CHORD (B+CH) / ARP selection.
@@ -40,7 +40,7 @@ CHORDI has three settings screens: the main menu, the Shift chord-editing menu a
 - **Encoder 3 turn** = chord type / extension selection (TRIAD through 13TH).
 - **Encoder 4 turn** = chord FREE / HOLD.
 
-Shift + right-hand piano key selects the root of the selected chord chromatically.
+Shift + right-hand piano key selects the root of the selected chord chromatically. Turning encoders 1–3 retriggers an actively held chord; encoder 4 and turns on other settings pages do not automatically retrigger it.
 
 ### 3. BASS / ARP SETTINGS MENU (PLAYBACK SETTINGS)
 
@@ -53,7 +53,18 @@ Shift + right-hand piano key selects the root of the selected chord chromaticall
 | 3 | FEEL (humanize) | FEEL (humanize) | FEEL (humanize) |
 | 4 | SKIN (COLOR / MONO) | Note length | Gate length |
 
-Unlike MAESTRO v139, CHORDI v27 has no separate fourth playback Shift menu: shifted encoder turns in playback settings adjust the same parameters. Click encoder 4 to return to the main menu before double-clicking it to mute.
+### 4. SECONDARY BASS / ARP SETTINGS MENU
+
+*Hold Shift while playback settings are displayed; release Shift to return.*
+
+| Encoder turn | BASS / B+CH | ARP |
+| --- | --- | --- |
+| 1 | Bass octave | Note set |
+| 2 | Bass source note | Arp octave |
+| 3 | Swing | Span (CHORDS) / Swing (MELODY) |
+| 4 | — | CARRY / RESTART |
+
+B+CH uses sustained bass accompaniment; swing applies to rhythmic bass playback. Click encoder 4 to return to the main menu before double-clicking it to mute.
 
 ### CHORD SET BROWSER
 
@@ -92,4 +103,4 @@ The graphics are provided for review; no rights are granted to the original priv
 
 ![Earlier hardware browser photo (v21)](screenshots/browser-v21.webp)
 
-These historical photographs do not depict every v27 change. The photographs predate the final visible rename; the browser photo also predates the final DELETE ? spacing adjustment.
+These historical photographs do not depict every v34 change. The photographs predate the final visible rename; the browser photo also predates the final DELETE ? spacing adjustment.
