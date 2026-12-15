@@ -1,10 +1,10 @@
 # CHORDI user manual
 
-Describes the private v27 development baseline, hardware-tested by the maintainer in a combined SDK 1.46 firmware build. Installation from the public builder is not available yet.
+Describes the private v34 development baseline, hardware-tested by the maintainer in a combined SDK 1.46 firmware build. Installation from the public builder is not available yet.
 
 ## QUICK START GUIDE
 
-CHORDI has three settings screens: the main menu, the Shift chord-editing menu and the playback settings menu. Encoders are numbered 1–4 from left to right. These controls apply while the CHORDI interface is focused.
+CHORDI has four settings screens: the main menu, the Shift chord-editing menu, the playback settings menu and its secondary Shift menu. Encoders are numbered 1–4 from left to right. These controls apply while the CHORDI interface is focused.
 
 ### 1. MAIN MENU
 
@@ -19,8 +19,8 @@ CHORDI has three settings screens: the main menu, the Shift chord-editing menu a
 - Double-click = save custom chord set; click once more within three seconds to confirm blinking SAVE ?.
 
 **Encoder 3**
-- Turn = melody black-key method selection.
-- Click = toggle MELODY / CHORD mode (confirm PUSH instead when a chord assignment is pending).
+- Turn = CHORDS / MELODY mode selection.
+- Click = confirm PUSH when a chord assignment is pending.
 
 **Encoder 4**
 - Turn = CHORD / BASS / BASS + CHORD (B+CH) / ARP selection.
@@ -36,7 +36,7 @@ CHORDI has three settings screens: the main menu, the Shift chord-editing menu a
 - **Encoder 3 turn** = chord type / extension selection (TRIAD through 13TH).
 - **Encoder 4 turn** = chord FREE / HOLD.
 
-Shift + right-hand piano key selects the root of the selected chord chromatically.
+Shift + right-hand piano key selects the root of the selected chord chromatically. Turning encoders 1–3 retriggers an actively held chord; encoder 4 and turns on other settings pages do not automatically retrigger it.
 
 ### 3. BASS / ARP SETTINGS MENU (PLAYBACK SETTINGS)
 
@@ -49,7 +49,18 @@ Shift + right-hand piano key selects the root of the selected chord chromaticall
 | 3 | FEEL (humanize) | FEEL (humanize) | FEEL (humanize) |
 | 4 | SKIN (COLOR / MONO) | Note length | Gate length |
 
-Unlike MAESTRO v139, CHORDI v27 has no separate fourth playback Shift menu: shifted encoder turns in playback settings adjust the same parameters. Click encoder 4 to return to the main menu before double-clicking it to mute.
+### 4. SECONDARY BASS / ARP SETTINGS MENU
+
+*Hold Shift while playback settings are displayed; release Shift to return.*
+
+| Encoder turn | BASS / B+CH | ARP |
+| --- | --- | --- |
+| 1 | Bass octave | Note set |
+| 2 | Bass source note | Arp octave |
+| 3 | Swing | Span (CHORDS) / Swing (MELODY) |
+| 4 | — | CARRY / RESTART |
+
+B+CH uses sustained bass accompaniment; swing applies to rhythmic bass playback. Click encoder 4 to return to the main menu before double-clicking it to mute.
 
 ### CHORD SET BROWSER
 
@@ -74,10 +85,10 @@ For further details, see the detailed sections below.
 |---|---|---|---|
 | 1 | Key | Clear held left slot / restore current set | — |
 | 2 | Factory set | Open browser | SAVE ? |
-| 3 | Melody method | CHORDS / MELODY; confirm PUSH first | — |
+| 3 | CHORDS / MELODY | Confirm PUSH | — |
 | 4 | CHORD / BASS / B+CH / ARP | Settings | Mute left chords |
 
-In CHORDS mode, right tiles audition related chords. In MELODY mode, right keys play notes mapped from the last left harmonic anchor; encoder 3 selects SCALE, EXTEND, BLUES, APPR or HYBRID. The method label is hidden in CHORDS. The last played chord remains in the central display, with its note count and selection ring. Muting left chords preserves harmonic selection and melody mapping while silencing left playback; right playback is unaffected. In COLOR, muted tiles are darker grey with dark text; MONO retains dim outlines.
+In CHORDS mode, right tiles audition related chords. In MELODY mode, right keys play notes mapped from the last left harmonic anchor; the adaptive mapping follows MAESTRO v156, with no selectable black-key method. The last played chord remains in the central display, with its note count and selection ring. Muting left chords preserves harmonic selection and melody mapping while silencing left playback; right playback is unaffected. In COLOR, muted tiles are darker grey with dark text; MONO retains dim outlines.
 
 ## Assign and edit
 
@@ -109,8 +120,8 @@ Double-click encoder 2 on the main page, then click again within three seconds w
 
 ## Settings
 
-Click encoder 4 to open or close. Settings vary with playback mode. CHORD and B+CH expose strum, order, FEEL and skin; BASS and ARP expose their rhythmic controls. Rates include straight and triplet subdivisions. COLOR and MONO change the interface, not the notes. MONO uses a softened brightest tile fill to improve selection-outline visibility. B+CH combines chord playback with bass.
+Click encoder 4 to open or close. Settings vary with playback mode. CHORD and B+CH expose strum, order, FEEL and skin; BASS and ARP expose their rhythmic controls. Rates include straight and triplet subdivisions. COLOR and MONO change the interface, not the notes. MONO distinguishes major (bright fill), minor (middle fill), diminished (dark fill), dominant (charcoal fill with thin outline) and suspended (black fill with thin outline). The bright last-played outline remains distinct. COLOR melody tiles use neutral grayscale fills. B+CH combines chord playback with bass.
 
 ## Notation
 
-Major triads have no suffix; m = minor, M7 = major seventh, 7 = dominant seventh, ° = diminished, ø7 = half-diminished, + = augmented, sus = suspended fourth, sus2 = suspended second. Longer labels can stack. Flats use b. Center dots count chord notes. Back up projects and user storage before changing experimental firmware.
+Major triads have no suffix; m = minor, M7 = major seventh, 7 = dominant seventh, ° = diminished, ø7 = half-diminished, + = augmented, sus = suspended fourth, sus2 = suspended second. Chord suffixes follow MAESTRO v156; longer labels stack at meaningful boundaries with more consistent font sizing. For example, DbM7#5 is an augmented major seventh, and BbmM7 is a minor-major seventh. Flats use b. Center dots count chord notes. Back up projects and user storage before changing experimental firmware.
